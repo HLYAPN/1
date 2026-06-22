@@ -420,7 +420,7 @@ static void ApplyMode(uint8_t mode)
 {
   if (mode == 0)
   {
-    SetRGBState(0);      /* 绿灯常亮 */
+    SetRGBState(0);      /* 绿 灯 常 亮 */
     SetBuzzerState(0);   /* 蜂鸣器持续鸣响 */
   }
   else if (mode == 1)
